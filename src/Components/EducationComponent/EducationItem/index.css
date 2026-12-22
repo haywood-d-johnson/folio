@@ -78,7 +78,6 @@
 
 @media (max-width: 786px) {
     .experience-item {
-        width: 95vw;
         margin: 5px 0;
     }
 }
